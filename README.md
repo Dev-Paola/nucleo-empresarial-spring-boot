@@ -1,6 +1,6 @@
 # Núcleo Empresarial — Java & Spring Boot
 
-Desenvolvi este projeto em **Java 21 com Spring Boot** para estudar e praticar, na prática, a modelagem de regras de negócio do **Núcleo Empresarial**, sem depender de front-end ou de um banco de dados externo nesta etapa inicial.
+Desenvolvi este projeto em **Java 21 com Spring Boot** para estudar, na prática, a modelagem de regras de negócio do **Núcleo Empresarial**, sem depender de front-end ou de um banco de dados externo nesta etapa inicial.
 
 A minha ideia foi ir além de um CRUD simples e isolar o fluxo real de operações em serviços separados, usando `CommandLineRunner` para executar toda a simulação direto no console assim que a aplicação sobe.
 
