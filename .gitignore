@@ -1,0 +1,13 @@
+﻿# IDE
+.idea/
+*.iml
+
+# Maven / Java
+target/
+demo/target/
+*.class
+*.log
+*.jar
+*.war
+.DS_Store
+Thumbs.db
